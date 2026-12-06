@@ -1,0 +1,5 @@
+peran,kolom,catatan
+Waktu / Rentang,Age (-> Kelompok_Usia),Tidak ada kolom tanggal di CSV
+Angka,"Sleep Duration, Quality of Sleep, Physical Activity Level, Stress Level, Heart Rate, Daily Steps, Systolic_BP, Diastolic_BP",Metrik numerik
+Kategori,"Gender, Occupation, BMI Category, Sleep Disorder, Blood Pressure",Kolom pengelompokan
+Identitas,Record_ID,ID unik per responden (132 baris)

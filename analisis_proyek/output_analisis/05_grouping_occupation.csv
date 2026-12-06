@@ -1,0 +1,12 @@
+Occupation,jumlah_responden,total_sleep_duration,rata_rata_sleep_duration,rata_rata_stress,rata_rata_daily_steps,porsi_durasi_tidur_persen
+Nurse,29,202.0,6.97,5.76,7558.62,21.61
+Engineer,22,171.6,7.8,4.23,5945.45,18.35
+Doctor,24,169.2,7.05,6.54,7050.0,18.1
+Lawyer,15,110.7,7.38,5.13,7073.33,11.84
+Teacher,15,100.8,6.72,5.0,5780.0,10.78
+Accountant,11,78.5,7.14,4.82,6890.91,8.4
+Salesperson,9,57.8,6.42,7.0,6000.0,6.18
+Software Engineer,3,19.5,6.5,6.33,5066.67,2.09
+Scientist,2,12.0,6.0,7.0,5350.0,1.28
+Manager,1,6.9,6.9,5.0,5500.0,0.74
+Sales Representative,1,5.9,5.9,8.0,3000.0,0.63
